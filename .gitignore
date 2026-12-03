@@ -22,3 +22,8 @@ next-env.d.ts
 
 # Local env files
 .env*
+.dev.vars*
+
+# Cloudflare / OpenNext
+/.open-next/
+/.wrangler/
